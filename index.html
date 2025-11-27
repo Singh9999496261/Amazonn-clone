@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Clone</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="navbar">
+   <!-- HOME ICON -->
+<div class="nav-home">
+  <i class="fa-solid fa-house"></i>
+</div>
+ <div class="nav-address border">
+      <p style="font-size: 0.8rem; color: #ccc;">Deliver to</p>
+      <div class="add-icon">
+        <i class="fa-solid fa-location-dot"></i>
+        <p>India</p>
+      </div>
+    </div>
+
+  <div class="nav-search">
+    <select class="search-select">
+    <option value="all">All</option>
+    <option value="electronics">Electronics</option>
+    <option value="fashion">Fashion</option>
+    <option value="mobiles">Mobiles</option>
+    <option value="home">Home & Kitchen</option>
+    <option value="beauty">Beauty</option>
+    <option value="grocery">Grocery</option>
+    <option value="books">Books</option>
+    <option value="appliances">Appliances</option>
+    <option value="toys">Toys & Games</option>
+    <option value="computers">Computers</option>
+    <option value="sports">Sports</option>
+    </select>
+  </select>
+   <input id="navSearch" placeholder="Search Amazon" class="search-input">
+    <div class="search-icon">
+     <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      </div>
+       <div class="nav-signin border">
+      <div onclick="openSignin()" style="cursor:pointer;">Hello, Sign in</div>
+      <div id="user-dashboard" class="dashboard-box" style="display:none;">
+      <div class="dashboard-content">
+       <h2>Welcome, shailendra</h2>
+
+        <div class="dash-item">Your Orders</div>
+        <div class="dash-item">Your Wishlist</div>
+        <div class="dash-item">Your Addresses</div>
+        <div class="dash-item">Payment Methods</div>
+         <button onclick="closeDashboard()" class="close-btn">Close</button>
+         </div>
+         </div>
+         <p class="nav-second">Account & Lists</p>
+         </div>
+         <div class="nav-orders border">
+         <p><span>Returns</span></p>
+          <p class="nav-second">& Orders</p>
+          </div>
+          <!-- CART -->
+         <div class="nav-cart border" onclick="openCart()">
+         <i class="fa-solid fa-cart-shopping"></i>
+      <span id="cart-count" class="cart-count">0</span>
+      Cart 
+      </div>
+
+      </div>
+       </header>
+      <!-- HERO SECTION -->
+       <div class="hero-section">
+  <div class="hero-msg">
+    <p>Welcome to Amazon Clone — Built by Shailendra</p>
+  </div>
+       </div>
+       <!-- PRODUCT SECTION -->
+        <section class="product-section">
+        <h2 class="section-title">🔥 Featured Products</h2>
+        <div class="product-grid">
+      <!-- 1 -->
+      <div class="product-card">
+      <img src="https://m.media-amazon.com/images/I/71TPda7cwUL._AC_UY327_FMwebp_QL65_.jpg">
+      <h3>HP Laptop 15s, i5 12th Gen</h3>
+      <p class="price">₹39999</p>
+      <button class="btn add-cart-btn"
+        data-id="1"
+        data-name="HP Laptop 15s"
+        data-price="39999"
+        data-img="https://m.media-amazon.com/images/I/71TPda7cwUL._AC_UY327_FMwebp_QL65_.jpg"
+      >Add to Cart</button>
+    </div>
+
+    <!-- 2 -->
+    <div class="product-card">
+      <img src="boat.jpeg">
+      <h3>boAt Rockerz 450</h3>
+      <p class="price">₹1299</p>
+      <button class="btn add-cart-btn"
+        data-id="2"
+        data-name="boAt Rockerz 450"
+        data-price="1299"
+        data-img="boat.jpeg"
+      >Add to Cart</button>
+    </div>
+
+    <!-- 3 -->
+    <div class="product-card">
+      
+      <img src="realme.jpeg">
+      <h3>Realme Narzo 60x 5G</h3>
+      <p class="price">₹12999</p>
+      <button class="btn add-cart-btn"
+        data-id="3"
+        data-name="Realme Narzo 60x 5G"
+        data-price="12999"
+        data-img="realme.jpeg"
+      >Add to Cart</button>
+    </div>
+
+    <!-- 4 -->
+    <div class="product-card">
+      <img src="washing_machine.webp">
+      <h3>Samsung 7kg Washing Machine</h3>
+      <p class="price">₹21499</p>
+      <button class="btn add-cart-btn"
+        data-id="4"
+        data-name="Samsung Washing Machine"
+        data-price="21499"
+        data-img="washing_machine.webp"
+      >Add to Cart</button>
+    </div>
+
+    <!-- 5 -->
+    <div class="product-card">
+      <img src="redmi.jpeg">
+      <h3>Redmi Note 12 Pro</h3>
+      <p class="price">₹17999</p>
+      <button
+        class="btn add-cart-btn"
+        data-id="5"
+        data-name="Redmi Note 12 Pro"
+        data-price="17999"
+        data-img="redmi.jpeg"
+      >Add to Cart</button>
+    </div>
+
+    <!-- 6 -->
+    <div class="product-card">
+      <img src="bedsheet.jpeg">
+      <h3>AmazonBasics Bedsheet</h3>
+      <p class="price">₹1099</p>
+      <button
+        class="btn add-cart-btn"
+        data-id="6"
+        data-name="AmazonBedsheet"
+        data-price="1099"
+        data-img="bedsheet.jpeg"
+      >Add to Cart</button>
+    </div>
+
+    <!-- Product 1 -->
+<div class="product-card">
+  <img src="https://m.media-amazon.com/images/I/71TPda7cwUL._AC_UY327_FMwebp_QL65_.jpg">
+  <h3>HP Laptop 15s, i5 12th Gen</h3>
+  <p class="price">₹39999</p>
+  <button class="btn add-cart-btn"
+    data-id="1"
+    data-name="HP Laptop 15s"
+    data-price="39999"
+    data-img="https://m.media-amazon.com/images/I/71TPda7cwUL._AC_UY327_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 2 -->
+<div class="product-card">
+  <img src="https://m.media-amazon.com/images/I/61u1VALn6JL._AC_UY327_FMwebp_QL65_.jpg">
+  <h3>boAt Rockerz 450 Headphones</h3>
+  <p class="price">₹1299</p>
+  <button class="btn add-cart-btn"
+    data-id="2"
+    data-name="boAt Rockerz 450"
+    data-price="1299"
+    data-img="https://m.media-amazon.com/images/I/61u1VALn6JL._AC_UY327_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 3 -->
+<div class="product-card">
+  <img src="one plus.jpg">
+  <h3>OnePlus Nord CE 2 Lite 5G</h3>
+  <p class="price">₹17499</p>
+  <button class="btn add-cart-btn"
+    data-id="3"
+    data-name="OnePlus Nord CE 2 Lite"
+    data-price="17499"
+    data-img="OnePlus"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 4 -->
+<div class="product-card">
+  <img src="iphone.webp">
+  <h3>Apple iPhone 14 (Blue)</h3>
+  <p class="price">₹58999</p>
+  <button class="btn add-cart-btn"
+    data-id="4"
+    data-name="iPhone 14"
+    data-price="58999"
+    data-img="https://m.media-amazon.com/images/I/71XBd2pQ-ML._AC_UY327_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 5 -->
+<div class="product-card">
+  <img src="sony camera.webp">
+  <h3>Sony Alpha ILCE 6100 Camera</h3>
+  <p class="price">₹58990</p>
+  <button class="btn add-cart-btn"
+    data-id="5"
+    data-name="Sony Alpha 6100"
+    data-price="58990"
+    data-img="https://m.media-amazon.com/images/I/61Qvs9DD-RS._AC_UY327_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 6 -->
+<div class="product-card">
+  <img src="https://m.media-amazon.com/images/I/61gscZYmaoL._AC_UL640_FMwebp_QL65_.jpg">
+  <h3>Noise ColorFit Pro 3 Smartwatch</h3>
+  <p class="price">₹2999</p>
+  <button class="btn add-cart-btn"
+    data-id="6"
+    data-name="Noise ColorFit Pro 3"
+    data-price="2999"
+    data-img="https://m.media-amazon.com/images/I/61gscZYmaoL._AC_UL640_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+<!-- Product 7 -->
+<div class="product-card">
+  <img src="nike shoes.jfif">
+  <h3>Nike Men's Running Shoes</h3>
+  <p class="price">₹3499</p>
+  <button class="btn add-cart-btn"
+    data-id="7"
+    data-name="Nike Running Shoes"
+    data-price="3499"
+    data-img="https://m.media-amazon.com/images/I/81yrO0pEY-L._AC_UL480_FMwebp_QL65_.jpg"
+  >Add to Cart</button>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-panel1">Back to Top</div>
+
+  <div class="foot-panel2">
+    <ul>
+      <p>Get to Know Us</p>
+      <a>About Us</a>
+      <a>Careers</a>
+      <a>Press Releases</a>
+      <a>Amazon Science</a>
+    </ul>
+
+    <ul>
+      <p>Connect with Us</p>
+      <a>Facebook</a>
+      <a>Instagram</a>
+      <a>Twitter</a>
+    </ul>
+
+    <ul>
+      <p>Make Money with Us</p>
+      <a>Sell on Amazon</a>
+      <a>Affiliate Program</a>
+      <a>Advertise Your Products</a>
+    </ul>
+
+    <ul>
+      <p>Let Us Help You</p>
+      <a>Your Account</a>
+      <a>Returns Centre</a>
+      <a>Help</a>
+    </ul>
+  </div>
+
+  <div class="foot-panel3">
+    <div class="logo"></div>
+  </div>
+
+  <div class="foot-panel4">
+    <p>© 2025 Amazon Clone — Created by Shailendra Singh</p>
+  </div>
+
+
+</footer>
+
+<script src="./js/cart.js"></script>
+<script>
+function goHome() {
+  window.location.href = "index.html";
+}
+</script>
+
+
+</div>
+
+<div id="signin-popup" style="
+    display:none;
+    position:fixed; top:0; left:0;
+    width:100%; height:100%;
+    background:rgba(0,0,0,0.6);
+    display:flex; justify-content:center; align-items:center;">
+
+    <div style="background:white; padding:20px; width:300px; border-radius:8px;">
+        <h2 style="text-align:center;">Sign In</h2>
+
+        <input id="email" type="text" placeholder="Enter Email"
+               style="width:100%; padding:10px; margin-top:10px;">
+
+        <input id="password" type="password" placeholder="Enter Password"
+               style="width:100%; padding:10px; margin-top:10px;">
+
+        <p id="signin-error" style="color:red; text-align:center; margin-top:10px;"></p>
+
+        <button onclick="loginUser()"
+                style="width:100%; padding:10px; background:#ff9900; border:none; margin-top:10px; font-weight:bold;">
+            Login
+        </button>
+
+        <button onclick="closeSignin()"
+                style="width:100%; padding:10px; background:#333; color:white; border:none; margin-top:10px;">
+            Close
+        </button>
+    </div>
+</div>
+
+</body>
+</html>
